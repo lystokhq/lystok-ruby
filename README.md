@@ -1,6 +1,6 @@
 # Lystok for Ruby
 
-The official library for the [Lystok](https://lystok.com) email API: send transactional email,
+The official library for the [Lystok](https://lystok.voloshyn.space) email API: send transactional email,
 keep contacts in step and check webhooks. No dependencies; Ruby 3.2+.
 
 ```sh

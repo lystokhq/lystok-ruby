@@ -8,7 +8,7 @@ Gem::Specification.new do |spec|
   spec.authors = ["Lystok"]
   spec.summary = "The official Ruby library for the Lystok email API."
   spec.description = "Send transactional email, keep contacts in step and check webhooks with the Lystok API. No dependencies."
-  spec.homepage = "https://lystok.com"
+  spec.homepage = "https://lystok.voloshyn.space"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.2"
 

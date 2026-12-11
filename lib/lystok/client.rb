@@ -6,7 +6,7 @@ module Lystok
   # Params are hashes with symbol or string keys, as the API names them (+template_id+). Answers
   # are hashes with symbol keys (+email[:created_at]+).
   class Client
-    DEFAULT_BASE_URL = "https://api.lystok.com"
+    DEFAULT_BASE_URL = "https://lystok-api.voloshyn.space"
     RETRY_STATUSES = [408, 429, 500, 502, 503, 504].freeze
 
     # @return [Emails]
@@ -18,7 +18,7 @@ module Lystok
 
     # @param key [String] an API key from Settings → For developers (+lk_live_…+); read it from wherever
     #   you keep secrets. Also accepted as +api_key:+.
-    # @param base_url [String, nil] default https://api.lystok.com
+    # @param base_url [String, nil] default https://lystok-api.voloshyn.space
     # @param timeout [Numeric] how long one attempt may wait for the API, in seconds
     # @param max_retries [Integer] how many times to try again after a network error, a timeout,
     #   429 or 5xx. Safe for emails too: every send carries an Idempotency-Key.
